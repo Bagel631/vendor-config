@@ -1,0 +1,19 @@
+{
+  "vendor": {
+    "name": "Microsoft",
+    "pitch": "Microsoft Azure cloud software",
+    "valueProps": [
+      "Improve storage on PC",
+      "Enhance security with AI monitoring"
+    ],
+    "outcomes": [
+      "Reduce space usage by 50%",
+      "Lower IT infrastructure costs"
+    ],
+    "customerExamples": [
+      "Fortune 500 enterprises",
+      "All companies that use PCs to store data"
+    ],
+    "industryHint": "Tech"
+  }
+}
